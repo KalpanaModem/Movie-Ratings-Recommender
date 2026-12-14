@@ -1,0 +1,9 @@
+Metric,Value
+MAE,0.6509
+RMSE,0.866
+Precision@10,0.01
+Recall@10,0.0079
+F1@10,0.0078
+Test Predictions,2000.0
+Evaluated Users,100.0
+Execution Time (seconds),6.19
